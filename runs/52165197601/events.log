@@ -1,0 +1,16 @@
+2026-12-27 20:20:11 | JOB START | threads 3 (x265 pools=3:frame-threads=2) | 1 video(s), 0 other file(s) | per-video CRF test, target 990 kb/s | scale 1280:720 | preset default
+2026-12-27 20:32:06 | [1/1] Casper s Haunted Christmas 2000 1080p WE TEST | CRF 23: 681 kb/s | CRF 26: 485 kb/s | 10.72% less bitrate per CRF point
+2026-12-27 20:38:41 | [1/1] Casper s Haunted Christmas 2000 1080p WE TEST | estimate CRF 19.7 -> verify 1000 kb/s (+1.0% vs 990) -> final CRF 19.8
+2026-12-27 20:38:41 | [1/1] Casper s Haunted Christmas 2000 1080p WE ENCODE START | CRF 19.8
+2026-12-27 21:38:03 | [1/1] Casper s Haunted Christmas 2000 1080p WE ENCODED | whole file 1080 kb/s | 1.49 GB -> 0.73 GB | took 59.4 min
+2026-12-27 21:38:03 | UPLOAD START Casper s Haunted Christmas 2000 1080p WEBRip DDP 2 0 10bit H 265-iVy.mkv (696.37 MB)
+2026-12-27 21:38:26 | UPLOADED Casper s Haunted Christmas 2000 1080p WEBRip DDP 2 0 10bit H 265-iVy.mkv (696.37 MB)
+2026-12-27 21:38:26 | ALL DONE
+2026-12-27 21:38:26 | UPLOAD START logs/run52165197601_20261227_213826_encode.txt (0.03 MB)
+2026-12-27 21:38:27 | UPLOADED logs/run52165197601_20261227_213826_encode.txt (0.03 MB)
+2026-12-27 21:38:27 | UPLOAD START logs/run52165197601_20261227_213826_events.txt (0.00 MB)
+2026-12-27 21:38:27 | UPLOADED logs/run52165197601_20261227_213826_events.txt (0.00 MB)
+2026-12-27 21:38:27 | UPLOAD START logs/run52165197601_20261227_213826_test.txt (0.42 MB)
+2026-12-27 21:38:28 | UPLOADED logs/run52165197601_20261227_213826_test.txt (0.42 MB)
+2026-12-27 21:38:28 | UPLOAD START logs/run52165197601_20261227_213826_dates.json (0.00 MB)
+2026-12-27 21:38:28 | UPLOADED logs/run52165197601_20261227_213826_dates.json (0.00 MB)
