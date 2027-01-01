@@ -28,7 +28,7 @@ on:
 
 jobs:
   download_encode_upload:
-    runs-on: ${{ inputs.runner || 'blacksmith-8vcpu-ubuntu-2404' }}
+    runs-on: bp-ubuntu-latest-arm64-4x
     permissions:
       contents: write
     env:
